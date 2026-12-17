@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+        <p class="subtitle">Student Registration & Dashboard</p>
+
+        <!-- Registration Form -->
+
+        <section class="card">
+
+            <h2>Student Registration</h2>
+
+            <form id="studentForm">
+
+                <label>Student Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter student name" required>
+
+                <label>Email</label>
+                <input type="email" id="email"
+                       placeholder="Enter email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                       placeholder="Enter phone number"
+                       pattern="[0-9]{10}" required>
+
+                <label>Department</label>
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option value="CSE">CSE</option>
+                    <option value="IT">IT</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="MECH">MECH</option>
+                    <option value="BCA">BCA</option>
+                </select>
+
+                <label>College Name</label>
+                <input type="text" id="college"
+                       placeholder="Enter college name" required>
+
+                <button type="submit">Register Student</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+        <!-- Student Dashboard -->
+
+        <section class="card">
+
+            <h2>Student Dashboard</h2>
+
+            <h3>Total Students: <span id="total">0</span></h3>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentList">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>lo
